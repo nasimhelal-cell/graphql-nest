@@ -1,0 +1,21 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type Post {
+  description: String!
+  id: ID!
+  title: String!
+}
+
+type Query {
+  getAllPosts: [Post!]!
+  getPostByID(id: String!): Post!
+  getUser: User!
+}
+
+type User {
+  age: Int!
+  id: ID!
+  username: String!
+}
